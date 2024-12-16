@@ -19,6 +19,9 @@ AMBER is a suite of biomolecular simulation programs, mainly used for molecular 
 Highly recommended for those unfamiliar with AMBER.
 ### [Creating Input Files](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Creating%20Input%20Files)
 Instructions on how to create appropriate coordinate and topology files.
+\
+\
+![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/pymol.jpeg)
 ## [PyMOL](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/PyMOL)
 ## [VMD](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/VMD)
 VMD is a molecular visualization program. It can be used for analyzing trajectories, normal mode analyses, and making movies.
