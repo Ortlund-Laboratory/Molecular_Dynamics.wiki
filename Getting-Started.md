@@ -15,3 +15,9 @@ vmd -f first_mol.pdb \
     -f -parm7 second_mol.prmtop -rst7 second_mol.rst \
     -f -parm7 third_mol.prmtop -crdbox third_mol_1st_frames.crd -crdbox third_mol_2nd_frames
 ```
+
+### Tutorial
+
+Let's do a tutorial to get started.
+
+First, we need to download the [following files](https://www.ks.uiuc.edu/Training/Tutorials/vmd/vmd-tutorial-files/).
