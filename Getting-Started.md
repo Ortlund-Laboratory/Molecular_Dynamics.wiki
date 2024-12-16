@@ -28,3 +28,4 @@ Then launch vmd:
 vmd
 ```
 Click *File -> New Molecule*. Use *Browse...* button to find `ubiquitin.psf` from the downloaded files. Once selected, click *Load*.
+Now, click *Browse...* again from the Molecule File Browser window. This time, select `pulling.dcd` and *Load*.
