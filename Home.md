@@ -5,9 +5,8 @@ This is an Ortlund Lab resource to standardize simulations and provide guideline
 For details regarding pulling from this resource, or contributing new materials, please contact [Dr Alasdair Keith](mailto:adkeith@emory.edu?subject=[GitHub]%20MD%20Ortlund%20Group%20%20Wiki).
 
 This page is designed to organize all of the pages on this wiki, as well as provide other useful links. Note that some pages may appear under more than one heading.
-
-
-
+\
+\
 ![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/sbgrid-logo-nomargins.svg)
 ## [SBGrid](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/SBGrid)
 SBGrid is a subscription-based consortium which organizes structural biology software. They update licenses and provide version control, making the use of these software much easier. Upon joining the Ortlund Lab, you likely will want to download and install SBGrid.
