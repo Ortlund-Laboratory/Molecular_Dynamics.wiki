@@ -11,7 +11,7 @@ tleap < leap.in
 
 where [[leap.in]] is a name of the script. 
 
-''xleap'' is a graphical version of ''tleap'' therefore sometimes is easier to call ''tleap'' in the form of a script.
+''xleap'' is a graphical version of ''tleap'' therefore sometimes is easier to call ''tleap''. Personally, I prefer tleap.
 
 '''1. Generate topology and coordinate files. '''
 
