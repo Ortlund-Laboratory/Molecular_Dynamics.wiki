@@ -21,3 +21,8 @@ vmd -f first_mol.pdb \
 Let's do a tutorial to get started.
 
 First, we need to download the [following files](https://www.ks.uiuc.edu/Training/Tutorials/vmd/vmd-tutorial-files/).
+
+Then launch vmd:
+
+```vmd
+```
