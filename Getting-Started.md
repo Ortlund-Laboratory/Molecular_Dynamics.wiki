@@ -32,4 +32,4 @@ Now, click *Browse...* again from the Molecule File Browser window. This time, s
 
 This should give a representation as follows:
 
-![](file:///home/adkeith@Eu.Emory.Edu/Pictures/Screenshots/Screenshot%20from%202024-12-16%2013-40-55.png)
+[place](file:///home/adkeith@Eu.Emory.Edu/Pictures/Screenshots/Screenshot%20from%202024-12-16%2013-40-55.png)
