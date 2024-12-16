@@ -36,4 +36,6 @@ This should give a representation as follows:
 
 A more appropriate visualization state can be achieved by clicking: *Graphics -> Representations...* and then selecting *NewCartoon* from the *Drawing Method* dropdown menu. This causes the solvent molecules to disappear and ubiquitin to be represented as follows:
 
+![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/Screenshot%20from%202024-12-16%2013-52-29.png)
+
 
