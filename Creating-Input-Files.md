@@ -25,15 +25,19 @@ If you don't have a structure (whether generated as an X-ray structure, or from 
   quit
 ```
 
-or you can build a protein from an existing pdb file.  There are two energy function that are most likely to
-be used an ALL-ATOM model or an UNITED ATOM  model.  For the ALL-ATOM model ''source leaprc.ff03''  or an UNITED 
-ATOM  model ''source leaprc.ff03ua'' 
+**NOTE:** In this example, we are using the ff03 force field. You may wish to use a different one.
 
+Alternatively, you can build a protein from an existing pdb file (here, protein.pdb).  There are two energy function that are most likely to
+be used: an ALL-ATOM model or an UNITED ATOM  model.  For the ALL-ATOM model, use `source leaprc.ff03`, and for the UNITED 
+ATOM  model, use `source leaprc.ff03ua`.
+
+```
    source leaprc.ff03
    mol=loadpdb protein.pdb.
    saveamberparm mol mol.prmtop  mol.inpcrd
    savepdb mol mol.pdb              
-   quit                                               
+   quit  
+```                                             
 
 On the beginning LEaP is reading force field parameters and AMBER libraries, and finally three files are produced: ''mol.prmtop'' with topology, ''mol.inpcrd'' with coordinates and ''mol.pdb'' which is PDB file that you can use to visualize the protein.
 
