@@ -87,3 +87,9 @@ ATOM     33  OXT PHE     2       7.287   1.835   1.161
 TER
 END
 ```
+
+This can be rectified by using the **protonate** script from [[AMBER]]. **protonate** (with the -k flag) reads through a PDB and replaces any hydrogen atoms it does not recognize with their AMBER equivalents. If you have AMBER installed, have set the $AMBERHOME variable and have included $AMBERHOME/exe in your $PATH - you should just be able to run it like this: 
+
+```
+protonate -k -i protein.pdb -o protein_amber.pdb
+```
