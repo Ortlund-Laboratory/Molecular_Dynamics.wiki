@@ -18,5 +18,6 @@ Instructions on how to create appropriate coordinate and topology files.
 ## [VMD](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/VMD)
 VMD is a molecular visualization program. It can be used for analyzing trajectories, normal mode analyses, and making movies.
 ### [Getting Started](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Getting%20Started)
+Instructions on how to load trajectories and make movies.
 ## [Chimera](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Chimera)
 ## [Useful Scripts](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Useful%20Scripts)
