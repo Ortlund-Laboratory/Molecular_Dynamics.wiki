@@ -48,4 +48,6 @@ The *slider* allows you to go over the frames of the trajectory manually, or a m
 
 Using this same example, we'll now make a trajectory movie.
 
-Click *Extensions -> Vizualization -> Movie Maker*. This brings up a new *VMD Movie Generator* window.
+Click *Extensions -> Visualization -> Movie Maker*. This brings up a new *VMD Movie Generator* window.
+
+![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/Screenshot%20from%202024-12-16%2014-08-46.png)
