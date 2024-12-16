@@ -2,13 +2,12 @@ When you want to use [[AMBER]], either on its own to run MD, you need to have tw
 
 Below you can find simple LEaP scripts generating topology and coordinate files. First, run ONE of the following commands:
 
-`  xleap -f leap.in
-
-  xleap < leap.in
-
-  tleap -f leap.in
-
-  tleap < leap.in`
+```  
+xleap -f leap.in
+xleap < leap.in
+tleap -f leap.in
+tleap < leap.in
+```
 
 where ''leap.in'' is a name of the script. 
 
