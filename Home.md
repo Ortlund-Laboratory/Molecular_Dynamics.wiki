@@ -17,6 +17,6 @@ Instructions on how to create appropriate coordinate and topology files.
 ## [PyMOL](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/PyMOL)
 ## [VMD](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/VMD)
 VMD is a molecular visualization program. It can be used for analyzing trajectories, normal mode analyses, and making movies.
-### [Getting Started](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/VMD/Getting%20Started)
+### [Getting Started](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Getting%20Started)
 ## [Chimera](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Chimera)
 ## [Useful Scripts](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Useful%20Scripts)
