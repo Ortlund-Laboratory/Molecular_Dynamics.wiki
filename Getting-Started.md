@@ -27,4 +27,4 @@ Then launch vmd:
 ```
 vmd
 ```
-Click *File -> New Molecule*
+Click *File -> New Molecule*. Use *Browse...* button to find `ubiquitin.psf` from the downloaded files. Once selected, click *Load*.
