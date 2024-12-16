@@ -7,6 +7,7 @@ For details regarding pulling from this resource, or contributing new materials,
 This page is designed to organize all of the pages on this wiki, as well as provide other useful links. Note that some pages may appear under more than one heading.
 
 ## [SBGrid](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/SBGrid)
+SBGrid is a subscription-based consortium which organizes structural biology software. They update licenses and provide version control, making the use of these software much easier. Upon joining the Ortlund Lab, you likely will want to download and install SBGrid.
 ## [AMBER](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/AMBER)
 ### [Creating Input Files](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Creating%20Input%20Files)
 ## [MD Trajectories](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/MD%20Trajectories)
