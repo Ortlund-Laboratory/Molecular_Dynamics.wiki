@@ -13,15 +13,17 @@ where [[leap.in]] is a name of the script.
 
 ''xleap'' is a graphical version of ''tleap'' therefore sometimes is easier to call ''tleap''. Personally, I prefer tleap.
 
-'''1. Generate topology and coordinate files. '''
+So, what to put in [[leap.in]]? There are some options.
 
-You need to build a peptide from a sequence:
+If you don't have a structure (whether generated as an X-ray structure, or from Alphafold, etc), you could build a peptide/protein from a sequence:
 
+```
   source leaprc.ff03
   mol = sequence {NALA ALA ALA ALA ALA ALA ALA CALA}
   saveamberparm mol mol.prmtop mol.inpcrd
   savepdb mol mol.pdb
   quit
+```
 
 or you can build a protein from an existing pdb file.  There are two energy function that are most likely to
 be used an ALL-ATOM model or an UNITED ATOM  model.  For the ALL-ATOM model ''source leaprc.ff03''  or an UNITED 
