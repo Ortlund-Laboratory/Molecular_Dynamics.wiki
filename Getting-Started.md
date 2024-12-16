@@ -46,3 +46,6 @@ The *slider* allows you to go over the frames of the trajectory manually, or a m
 
 ### Making Movies
 
+Using this same example, we'll now make a trajectory movie.
+
+Click *Extensions -> Vizualization -> Movie Maker*. This brings up a new *VMD Movie Generator* window.
