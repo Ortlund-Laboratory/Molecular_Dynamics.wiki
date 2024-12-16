@@ -24,5 +24,6 @@ First, we need to download the [following files](https://www.ks.uiuc.edu/Trainin
 
 Then launch vmd:
 
-```vmd
+```
+vmd
 ```
