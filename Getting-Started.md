@@ -16,7 +16,7 @@ vmd -f first_mol.pdb \
     -f -parm7 third_mol.prmtop -crdbox third_mol_1st_frames.crd -crdbox third_mol_2nd_frames
 ```
 
-### Tutorial
+### Tutorial - Loading Trajectories
 
 Let's do a tutorial to get started.
 
@@ -27,3 +27,4 @@ Then launch vmd:
 ```
 vmd
 ```
+Click *File -> New Molecule*
