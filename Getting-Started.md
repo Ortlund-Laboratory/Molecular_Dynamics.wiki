@@ -40,4 +40,4 @@ A more appropriate visualization state can be achieved by clicking: *Graphics ->
 
 Analysis of the trajectory can be achieved by manipulating the features of the VMD Main window:
 
-
+![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/Screenshot%20from%202024-12-16%2013-55-52.png)
