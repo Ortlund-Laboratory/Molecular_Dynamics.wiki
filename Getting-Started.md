@@ -43,3 +43,6 @@ Analysis of the trajectory can be achieved by manipulating the features of the V
 ![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/Screenshot%20from%202024-12-16%2013-55-52.png)
 
 The *slider* allows you to go over the frames of the trajectory manually, or a movie of the trajectory can be played at adjustable speed in a number of modes (Once, Loop or Rock). This particular example is from an AFM experiment and shows ubiquitin unfolding as it is pulled. 
+
+### Making Movies
+
