@@ -13,6 +13,7 @@ AMBER is a suite of biomolecular simulation programs, mainly used for molecular 
 ### [Tutorials](https://ambermd.org/tutorials/)
 Highly recommended for those unfamiliar with AMBER.
 ### [Creating Input Files](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Creating%20Input%20Files)
+Instructions on how to create appropriate coordinate and topology files.
 ## [MD Trajectories](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/MD%20Trajectories)
 ## [Visualization](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/Vizualization)
 ### [PyMOL](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/PyMOL)
