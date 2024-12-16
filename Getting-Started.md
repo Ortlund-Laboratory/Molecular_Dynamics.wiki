@@ -7,7 +7,7 @@ It is possible to load most files using command line flags, making loading many 
 Examples:
 
 ```
-vmd -f first_mol.pdb 
-vmd -f -parm7 second_mol.prmtop -rst7 second_mol.rst 
-vmd -f -parm7 third_mol.prmtop -crdbox third_mol_1st_frames.crd -crdbox third_mol_2nd_frames
+vmd -f first_mol.pdb \
+    -f -parm7 second_mol.prmtop -rst7 second_mol.rst \
+    -f -parm7 third_mol.prmtop -crdbox third_mol_1st_frames.crd -crdbox third_mol_2nd_frames
 ```
