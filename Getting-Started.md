@@ -38,4 +38,6 @@ A more appropriate visualization state can be achieved by clicking: *Graphics ->
 
 ![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/Screenshot%20from%202024-12-16%2013-52-29.png)
 
+Analysis of the trajectory can be achieved by manipulating the features of the VMD Main window:
+
 
