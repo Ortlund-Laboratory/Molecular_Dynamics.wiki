@@ -12,7 +12,7 @@ This page is designed to organize all of the pages on this wiki, as well as prov
 SBGrid is a subscription-based consortium which organizes structural biology software. They update licenses and provide version control, making the use of these software much easier. Upon joining the Ortlund Lab, you likely will want to download and install SBGrid.
 \
 \
-![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/Untitled.jpeg)
+<img src="https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/Untitled.jpeg" width="300">
 ## [AMBER](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/AMBER)
 AMBER is a suite of biomolecular simulation programs, mainly used for molecular dynamics simulations. AMBER uses force fields to simulate biomolecular behavior. Before running simulations, the biomolecules need to be parameterized properly to interact properly with these force fields.
 ### [Tutorials](https://ambermd.org/tutorials/)
@@ -21,7 +21,7 @@ Highly recommended for those unfamiliar with AMBER.
 Instructions on how to create appropriate coordinate and topology files.
 \
 \
-![](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/pymol.jpeg)
+<img src="https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/pymol.jpeg" width="200">
 ## [PyMOL](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/PyMOL)
 ## [VMD](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/wiki/VMD)
 VMD is a molecular visualization program. It can be used for analyzing trajectories, normal mode analyses, and making movies.
