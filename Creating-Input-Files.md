@@ -1,16 +1,11 @@
-When you want to use [[AMBER]], either on its own to run MD, or interfaced with any of the group software ([[GMIN]], [[OPTIM]] or [[PATHSAMPLE]]), you need to have two files at your disposal. These are the topology file (which describes the atom types, connectivity of atoms, force field parameters for angles, etc.) and the coordinate file (which shockingly defines the coordinates of the atoms in your system).
+When you want to use [[AMBER]], either on its own to run MD, you need to have two files at your disposal. These are the topology file (which describes the atom types, connectivity of atoms, force field parameters for angles, etc.) and the coordinate file (xyz coordinates of your system).
 
-To start work with [[AMBER]] you need files defining your system (topology and coordinates) and driving file with keyword defining conditions for molecular dynamics. The detailed tutorial referring specially to point 3 (how to get the topology and coordinate files for system with ligand) is presented in tutorial [[Preparing an AMBER topology file for a protein plus ligand system]]. 
+Below you can find simple LEaP scripts generating topology and coordinate files. First, run ONE of the following commands:
 
-It is important that one uses the symmetrised version of the parameters that Edyta work.  These are available 
-via svn in AMBERTOOLS.  When calling ''tleap'' it is important that you are using the version in AMBERTOOLS which 
-utilises the correct version of these parameters.  If not one could have some unfortunate problems when making 
-connective with OPTIM and PATHSAMPLE. Below you can find simple LEaP scripts generating topology and coordinate files for three exemplary cases. In each case you need to run ONE of the following commands:
-
-  xleap -f leap.in
+`  xleap -f leap.in
   xleap < leap.in
   tleap -f leap.in
-  tleap < leap.in
+  tleap < leap.in`
 
 where ''leap.in'' is a name of the script. 
 
