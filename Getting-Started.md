@@ -54,4 +54,4 @@ Click *Extensions -> Visualization -> Movie Maker*. This brings up a new *VMD Mo
 
 On this new window, click *Movie Settings -> Trajectory*. I also chose to select *Image Smoothing* for a less jumpy movie. If you're happy, click *Make Movie*. Note that the length of the movie is automatically set as 4 seconds. For a trajectory, duration of the movie can be decreased, but cannot be increased.
 
-[https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/ubiquitin.mp4](https://github.com/Ortlund-Laboratory/Molecular_Dynamics/blob/main/Wiki_Files/ubiquitin.mp4)
+[Ubiquitin_Movie](https://rawcdn.githack.com/Ortlund-Laboratory/Molecular_Dynamics/dcf753dceb745b390d97f29b32a8a5fa32d00ac9/Wiki_Files/ubiquitin.mp4)
