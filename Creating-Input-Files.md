@@ -9,7 +9,7 @@ tleap -f leap.in
 tleap < leap.in
 ```
 
-where ''leap.in'' is a name of the script. 
+where [[leap.in]] is a name of the script. 
 
 ''xleap'' is a graphical version of ''tleap'' therefore sometimes is easier to call ''tleap'' in the form of a script.
 
